@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kerrouche Soufiane – Sports Coach & Trainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-logo">K.SOUFIANE</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home"       data-en="Home"          data-ar="الرئيسية">Home</a></li>
+    <li><a href="#about"      data-en="About"         data-ar="عني">About</a></li>
+    <li><a href="#education"  data-en="Education"     data-ar="التعليم">Education</a></li>
+    <li><a href="#experience" data-en="Experience"    data-ar="الخبرة">Experience</a></li>
+    <li><a href="#services"   data-en="Services"      data-ar="الخدمات">Services</a></li>
+    <li><a href="#blog"       data-en="Blog"          data-ar="المدونة">Blog</a></li>
+    <li><a href="#book"       data-en="Book a Session" data-ar="احجز جلسة">Book a Session</a></li>
+    <li><a href="#contact"    data-en="Contact"       data-ar="التواصل">Contact</a></li>
+  </ul>
+  <div class="nav-controls">
+    <button class="lang-btn" id="langToggle" title="Switch Language">AR / EN</button>
+    <button class="ctrl-btn" id="themeToggle" title="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home"       data-en="Home"          data-ar="الرئيسية">Home</a>
+  <a href="#about"      data-en="About"         data-ar="عني">About</a>
+  <a href="#education"  data-en="Education"     data-ar="التعليم">Education</a>
+  <a href="#experience" data-en="Experience"    data-ar="الخبرة">Experience</a>
+  <a href="#services"   data-en="Services"      data-ar="الخدمات">Services</a>
+  <a href="#blog"       data-en="Blog"          data-ar="المدونة">Blog</a>
+  <a href="#book"       data-en="Book a Session" data-ar="احجز جلسة">Book a Session</a>
+  <a href="#contact"    data-en="Contact"       data-ar="التواصل">Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════
+     HERO
+═══════════════════════════════════ -->
+<section id="home">
+  <div class="hero-bg">
+    <div class="hero-circle c1"></div>
+    <div class="hero-circle c2"></div>
+    <div class="hero-circle c3"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span data-en="Available for coaching sessions" data-ar="متاح للجلسات التدريبية">Available for coaching sessions</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="accent-red" data-en="SPORTS" data-ar="مدرب">SPORTS</span><br>
+        <span class="accent-blue" data-en="COACH &" data-ar="رياضي">COACH &</span><br>
+        <span data-en="TRAINER" data-ar="محترف">TRAINER</span>
+      </h1>
+      <p class="hero-sub" data-en="Master's degree in Elite Athletic Training · Karate · Handball · Fitness · Physical Education · El-Oued, Algeria"
+         data-ar="ماستر في التدريب الرياضي للنخبة · كاراتيه · كرة يد · لياقة بدنية · تربية بدنية · الوادي، الجزائر">
+        Master's degree in Elite Athletic Training · Karate · Handball · Fitness · Physical Education · El-Oued, Algeria
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">20+</div>
+          <div class="stat-label" data-en="Years Sport" data-ar="سنة رياضة">Years Sport</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">60+</div>
+          <div class="stat-label" data-en="Clients Coached" data-ar="متدرب">Clients Coached</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label" data-en="Publications" data-ar="أبحاث منشورة">Publications</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">5+</div>
+          <div class="stat-label" data-en="Disciplines" data-ar="تخصصات">Disciplines</div>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <a href="#book" class="btn-primary">
+          <i class="fas fa-calendar-check"></i>
+          <span data-en="Book a Session" data-ar="احجز جلسة">Book a Session</span>
+        </a>
+        <a href="#about" class="btn-secondary">
+          <i class="fas fa-user"></i>
+          <span data-en="About Me" data-ar="عني">About Me</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-ring">
+        <div class="avatar-ring-inner">
+          <div class="avatar-initials">
+            <img src="profile.jpg" alt="" srcset="">
+          </div>
+        </div>
+      </div>
+      <div class="avatar-badge-floating">
+        <i class="fas fa-medal"></i>
+        <span data-en="Black Belt 2nd Dan" data-ar="حزام أسود درجة 2">Black Belt 2nd Dan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     ABOUT
+═══════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <h3 data-en="Kerrouche Soufiane" data-ar="كروش سفيان">Kerrouche Soufiane</h3>
+          <p data-en="Sports Science Professional · Master's Degree · PE Teacher · Certified Karate Instructor"
+             data-ar="متخصص في علوم الرياضة · ماستر · مدرس التربية البدنية · مدرب كاراتيه معتمد">
+            Sports Science Professional · Master's Degree · PE Teacher · Certified Karate Instructor
+          </p>
+          <div class="about-tags">
+            <span class="tag" data-en="Karate" data-ar="كاراتيه">Karate</span>
+            <span class="tag" data-en="Handball" data-ar="كرة اليد">Handball</span>
+            <span class="tag" data-en="Fitness" data-ar="لياقة بدنية">Fitness</span>
+            <span class="tag" data-en="Nutrition" data-ar="تغذية">Nutrition</span>
+            <span class="tag" data-en="Lifeguard" data-ar="منقذ">Lifeguard</span>
+            <span class="tag" data-en="CPR / First Aid" data-ar="إسعافات أولية">CPR / First Aid</span>
+          </div>
+        </div>
+        <div class="about-card-small">
+          <div class="about-icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <small data-en="Location" data-ar="الموقع">Location</small>
+            <strong>El-Oued, Algeria</strong>
+          </div>
+        </div>
+      </div>
+      <div class="about-content reveal reveal-delay-2">
+        <p class="section-label" data-en="ABOUT ME" data-ar="عني">ABOUT ME</p>
+        <h2 class="section-title" data-en="Passion for Sport,<br>Science in Training" data-ar="شغف بالرياضة،<br>علم في التدريب">Passion for Sport,<br>Science in Training</h2>
+        <p data-en="As a Sports Science professional with a Master's degree, I bring a comprehensive understanding of athletic development and performance enhancement. My coaching experience spans various age groups and sports, notably Karate and Handball."
+           data-ar="كمتخصص في علوم الرياضة بدرجة الماستر، أجلب فهمًا شاملاً للتطوير الرياضي وتحسين الأداء. تمتد خبرتي التدريبية عبر مختلف الفئات العمرية والرياضات، ولا سيما الكاراتيه وكرة اليد.">
+          As a Sports Science professional with a Master's degree, I bring a comprehensive understanding of athletic development and performance enhancement. My coaching experience spans various age groups and sports, notably Karate and Handball.
+        </p>
+        <p data-en="A proactive and results-oriented team player, I excel in organizational management and possess a proven ability to adapt quickly to dynamic environments. My key strengths include creative problem-solving and building collaborative relationships with athletes."
+           data-ar="لاعب فريق استباقي وموجه نحو النتائج، أتميز في الإدارة التنظيمية وأمتلك قدرة مثبتة على التكيف بسرعة مع البيئات الديناميكية.">
+          A proactive and results-oriented team player, I excel in organizational management and possess a proven ability to adapt quickly to dynamic environments. My key strengths include creative problem-solving and building collaborative relationships with athletes.
+        </p>
+        <div class="skills-grid">
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-dumbbell"></i></div><span data-en="Athletic Training" data-ar="التدريب الرياضي">Athletic Training</span></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-utensils"></i></div><span data-en="Nutritional Guidance" data-ar="التوجيه الغذائي">Nutritional Guidance</span></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-heartbeat"></i></div><span data-en="CPR & First Aid" data-ar="إسعافات أولية">CPR & First Aid</span></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-swimmer"></i></div><span data-en="Aquatic Safety" data-ar="السلامة المائية">Aquatic Safety</span></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-child"></i></div><span data-en="Youth Coaching" data-ar="تدريب الأطفال">Youth Coaching</span></div>
+          <div class="skill-item"><div class="skill-icon"><i class="fas fa-chart-line"></i></div><span data-en="Performance Analysis" data-ar="تحليل الأداء">Performance Analysis</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     EDUCATION
+═══════════════════════════════════ -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="ACADEMIC BACKGROUND" data-ar="الخلفية الأكاديمية">ACADEMIC BACKGROUND</p>
+      <h2 class="section-title" data-en="Education & Qualifications" data-ar="التعليم والمؤهلات">Education & Qualifications</h2>
+    </div>
+
+    <div class="timeline" id="eduTimeline">
+      <!-- filled by JS data -->
+    </div>
+
+    <div class="section-header reveal" style="margin-top:4rem;margin-bottom:2rem">
+      <p class="section-label" data-en="PUBLISHED RESEARCH" data-ar="الأبحاث المنشورة">PUBLISHED RESEARCH</p>
+      <h2 class="section-title" data-en="Publications" data-ar="المنشورات">Publications</h2>
+    </div>
+    <div id="publications"></div>
+
+    <div class="section-header reveal" style="margin-top:4rem;margin-bottom:2rem">
+      <p class="section-label" data-en="CERTIFICATES" data-ar="الشهادات">CERTIFICATES</p>
+      <h2 class="section-title" data-en="Certifications" data-ar="الشهادات والدبلومات">Certifications</h2>
+    </div>
+    <div class="certs-grid" id="certsGrid"></div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     EXPERIENCE
+═══════════════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="WORK HISTORY" data-ar="المسيرة المهنية">WORK HISTORY</p>
+      <h2 class="section-title" data-en="Professional Experience" data-ar="الخبرة المهنية">Professional Experience</h2>
+    </div>
+    <div class="exp-grid" id="expGrid"></div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     SERVICES
+═══════════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="WHAT I OFFER" data-ar="ما أقدمه">WHAT I OFFER</p>
+      <h2 class="section-title" data-en="My Services" data-ar="خدماتي">My Services</h2>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     BLOG
+═══════════════════════════════════ -->
+<section id="blog">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="ARTICLES & TIPS" data-ar="مقالات ونصائح">ARTICLES & TIPS</p>
+      <h2 class="section-title" data-en="My Blog" data-ar="مدونتي">My Blog</h2>
+    </div>
+    <!-- Blog posts will be rendered here when data is available -->
+    <div class="blog-grid" id="blogGrid" style="margin-top:2rem"></div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     BOOK A SESSION
+═══════════════════════════════════ -->
+<section id="book">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="GET STARTED" data-ar="ابدأ الآن">GET STARTED</p>
+      <h2 class="section-title" data-en="Book a Session" data-ar="احجز جلسة">Book a Session</h2>
+    </div>
+    <div class="book-wrap">
+      <div class="book-info reveal">
+        <p data-en="Ready to transform your fitness journey? Choose the type of session that fits your goals and let's get started."
+           data-ar="هل أنت مستعد لتحويل رحلتك الرياضية؟ اختر نوع الجلسة المناسبة لأهدافك ولنبدأ.">
+          Ready to transform your fitness journey? Choose the type of session that fits your goals and let's get started.
+        </p>
+        <div class="session-types">
+          <div class="session-type selected" data-type="personal">
+            <div class="session-type-icon"><i class="fas fa-user"></i></div>
+            <div class="session-type-text">
+              <h4 data-en="Personal Training" data-ar="تدريب شخصي">Personal Training</h4>
+              <p data-en="1-on-1 tailored training sessions" data-ar="جلسات تدريبية فردية مخصصة">1-on-1 tailored training sessions</p>
+            </div>
+          </div>
+          <div class="session-type" data-type="group">
+            <div class="session-type-icon"><i class="fas fa-users"></i></div>
+            <div class="session-type-text">
+              <h4 data-en="Group Training" data-ar="تدريب جماعي">Group Training</h4>
+              <p data-en="Energetic group fitness sessions" data-ar="جلسات لياقة جماعية">Energetic group fitness sessions</p>
+            </div>
+          </div>
+          <div class="session-type" data-type="karate">
+            <div class="session-type-icon"><i class="fas fa-fist-raised"></i></div>
+            <div class="session-type-text">
+              <h4 data-en="Karate Coaching" data-ar="تدريب الكاراتيه">Karate Coaching</h4>
+              <p data-en="Technical karate training & kata" data-ar="تدريب تقني على الكاراتيه والكاتا">Technical karate training & kata</p>
+            </div>
+          </div>
+          <div class="session-type" data-type="nutrition">
+            <div class="session-type-icon"><i class="fas fa-apple-alt"></i></div>
+            <div class="session-type-text">
+              <h4 data-en="Nutrition Consultation" data-ar="استشارة غذائية">Nutrition Consultation</h4>
+              <p data-en="Science-based nutritional guidance" data-ar="توجيه غذائي مبني على أسس علمية">Science-based nutritional guidance</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="book-form reveal reveal-delay-2" id="bookFormWrap">
+        <h3 data-en="Request a Session" data-ar="اطلب جلسة">Request a Session</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-en="First Name" data-ar="الاسم الأول">First Name</label>
+            <input type="text" id="bfName" placeholder="Your first name"/>
+          </div>
+          <div class="form-group">
+            <label data-en="Last Name" data-ar="اللقب">Last Name</label>
+            <input type="text" id="bfLname" placeholder="Your last name"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-en="Email / Phone" data-ar="البريد / الهاتف">Email / Phone</label>
+          <input type="text" id="bfContact" placeholder="email@example.com or +213..."/>
+        </div>
+        <div class="form-group">
+          <label data-en="Session Type" data-ar="نوع الجلسة">Session Type</label>
+          <select id="bfType">
+            <option value="personal" data-en="Personal Training" data-ar="تدريب شخصي">Personal Training</option>
+            <option value="group"    data-en="Group Training"    data-ar="تدريب جماعي">Group Training</option>
+            <option value="karate"   data-en="Karate Coaching"   data-ar="تدريب الكاراتيه">Karate Coaching</option>
+            <option value="nutrition" data-en="Nutrition Consultation" data-ar="استشارة غذائية">Nutrition Consultation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-en="Preferred Date" data-ar="التاريخ المفضل">Preferred Date</label>
+          <input type="date" id="bfDate"/>
+        </div>
+        <div class="form-group">
+          <label data-en="Your Goal / Notes" data-ar="هدفك / ملاحظات">Your Goal / Notes</label>
+          <textarea id="bfNotes" placeholder="Tell me about your fitness goals..."></textarea>
+        </div>
+        <button class="btn-book" onclick="submitBooking()">
+          <i class="fas fa-calendar-check"></i>
+          <span data-en=" Confirm Booking" data-ar=" تأكيد الحجز"> Confirm Booking</span>
+        </button>
+        <div class="booking-success" id="bookingSuccess">
+          <i class="fas fa-check-circle"></i>
+          <h4 data-en="Booking Request Sent!" data-ar="تم إرسال طلب الحجز!">Booking Request Sent!</h4>
+          <p style="color:var(--text2);font-size:.9rem" data-en="I'll get back to you within 24 hours." data-ar="سأرد عليك خلال 24 ساعة.">I'll get back to you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gradient-divider"></div>
+
+<!-- ═══════════════════════════════════
+     CONTACT
+═══════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" data-en="GET IN TOUCH" data-ar="تواصل معي">GET IN TOUCH</p>
+      <h2 class="section-title" data-en="Contact Me" data-ar="تواصل معي">Contact Me</h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <p data-en="Have a question or want to work together? Feel free to reach out through any of the channels below."
+           data-ar="هل لديك سؤال أو تريد العمل معًا؟ لا تتردد في التواصل عبر أي من القنوات أدناه.">
+          Have a question or want to work together? Feel free to reach out through any of the channels below.
+        </p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">
+              <small data-en="Location" data-ar="الموقع">Location</small>
+              <strong>El-Oued, Algeria</strong>
+            </div>
+          </div>
+          <a href="tel:+213673236715" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">
+              <small data-en="Phone" data-ar="الهاتف">Phone</small>
+              <strong>+213 673 236 715</strong>
+            </div>
+          </a>
+          <a href="mailto:K.Soufiane.Fit@gmail.com" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <small data-en="Email" data-ar="البريد الإلكتروني">Email</small>
+              <strong>K.Soufiane.Fit@gmail.com</strong>
+            </div>
+          </a>
+          <a href="https://kersoufiane.github.io/K.Soufiane.Fit/" target="_blank" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-globe"></i></div>
+            <div class="contact-item-text">
+              <small data-en="Website" data-ar="الموقع الإلكتروني">Website</small>
+              <strong>kersoufiane.github.io</strong>
+            </div>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="https://kersoufiane.github.io/K.Soufiane.Fit/" target="_blank" class="social-btn gh"><i class="fab fa-github"></i></a>
+          <a href="mailto:K.Soufiane.Fit@gmail.com" class="social-btn em"><i class="fas fa-envelope"></i></a>
+          <a href="https://wa.me/213673236715" target="_blank" class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2" id="contactFormWrap">
+        <h3 data-en="Send a Message" data-ar="أرسل رسالة">Send a Message</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-en="Name" data-ar="الاسم">Name</label>
+            <input type="text" id="cfName" placeholder="Your name"/>
+          </div>
+          <div class="form-group">
+            <label data-en="Email" data-ar="البريد">Email</label>
+            <input type="email" id="cfEmail" placeholder="email@example.com"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-en="Subject" data-ar="الموضوع">Subject</label>
+          <input type="text" id="cfSubject" placeholder="What is it about?"/>
+        </div>
+        <div class="form-group">
+          <label data-en="Message" data-ar="الرسالة">Message</label>
+          <textarea id="cfMessage" placeholder="Your message..." style="min-height:130px"></textarea>
+        </div>
+        <button class="btn-send" onclick="submitContact()">
+          <i class="fas fa-paper-plane"></i>
+          <span data-en=" Send Message" data-ar=" إرسال الرسالة"> Send Message</span>
+        </button>
+        <div class="send-success" id="sendSuccess">
+          <i class="fas fa-check-circle"></i>
+          <h4 data-en="Message Sent!" data-ar="تم إرسال الرسالة!">Message Sent!</h4>
+          <p style="color:var(--text2);font-size:.9rem" data-en="Thank you! I'll reply soon." data-ar="شكراً! سأرد قريباً.">Thank you! I'll reply soon.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     BLOG MODAL (POPUP HTML)
+═══════════════════════════════════ -->
+<div id="blogModal" class="modal-overlay">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeBlogModal()"><i class="fas fa-times"></i></button>
+    <img id="modalImg" class="modal-img" src="" alt="Blog Image">
+    <div class="modal-body">
+      <div class="modal-meta">
+        <span id="modalCat" class="cat"></span>
+        <span><i class="fas fa-calendar-alt"></i> <span id="modalDate" style="margin: 0 5px;"></span></span>
+      </div>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <div id="modalText" class="modal-text"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     FOOTER
+═══════════════════════════════════ -->
+<footer>
+  <span class="logo-f">K.SOUFIANE</span>
+  <p data-en="© 2025 Kerrouche Soufiane. All rights reserved." data-ar="© 2025 كروش سفيان. جميع الحقوق محفوظة.">
+    © 2025 Kerrouche Soufiane. All rights reserved.
+  </p>
+  <a href="mailto:K.Soufiane.Fit@gmail.com">K.Soufiane.Fit@gmail.com</a>
+</footer>
+
+<!-- Scroll to Top -->
+<button id="scrollTop" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ═══════════════════════════════════
+     DATA (SQLite-ready structures)
+     Each array mirrors a DB table row
+═══════════════════════════════════ -->
+<!-- إضافة مكتبة EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
